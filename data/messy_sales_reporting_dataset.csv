@@ -1,0 +1,363 @@
+Customer Name,City,Gender,Category,Order Date,Orders,Sales,Rating
+Customer 1,Mumbai ,Female,Home,2025-06-22,11,12602.55,3.8
+Customer 2,Bengaluru, male,Electronics,2025-02-04,9,,
+Customer 3, pune,Female,electronics,2025-06-07,8,3021.44,3.4
+Customer 4,Hyderabad, male,clothing ,2025-06-07,3,13643.79,3.8
+Customer 5,Mumbai ,female,Electronics,2025-05-14,11,9781.13,3.0
+Customer 6,Delhi,Male,clothing ,2025-03-08,12,11696.51,3.4
+Customer 7,Mumbai ,F,Electronics,2025-03-21,13,15296.97,4.2
+Customer 8, pune, male,Home,2025-01-07,9,12806.06,4.6
+Customer 9,Hyderabad,Male,electronics,2025-06-29,3,13726.59,3.3
+Customer 10,,Female,electronics,2025-01-14,9,12415.76,2.1
+Customer 11, pune,Female,Beauty,2025-03-14,2,10519.4,2.5
+Customer 12, pune,Male,clothing ,2025-05-23,12,19411.11,2.1
+Customer 13,Delhi,,Electronics,2025-05-29,10,798.98,4.0
+Customer 14,Chennai,female,Electronics,2025-06-12,9,15161.85,3.0
+Customer 15,Hyderabad,female,Clothing,2025-03-07,8,14354.95,3.6
+Customer 16,Pune,Male,Beauty,2025-04-01,9,18046.39,3.5
+Customer 17, pune, male,Clothing,2025-05-10,5,15176.22,2.2
+Customer 18,, male,Clothing,2025-06-12,11,20756.57,3.2
+Customer 19,Pune,Male,Clothing,2025-01-20,11,23997.33,2.7
+Customer 20,Hyderabad, male,clothing ,2025-01-10,2,8891.84,3.3
+Customer 21,Mumbai, male,clothing ,2025-01-25,8,6070.1,2.6
+Customer 22,Chennai,,Home,2025-01-25,12,10878.12,4.5
+Customer 23,Delhi, male,Home,2025-02-23,6,7554.28,2.5
+Customer 24,Mumbai,M,Clothing,2025-02-02,8,15566.28,4.9
+Customer 25,Delhi,F,Beauty,2025-06-13,11,22840.38,3.2
+Customer 26,Mumbai ,Female,Electronics,2025-04-05,5,3908.35,4.5
+Customer 27,Bengaluru,M,clothing ,2025-01-14,10,2969.47,3.9
+Customer 28,Delhi, male,Beauty,2025-03-06,2,6772.38,4.2
+Customer 29,Delhi,female,electronics,2025-04-20,6,18289.34,4.3
+Customer 30,Hyderabad,Male,clothing ,2025-03-21,5,15027.59,
+Customer 31,Delhi,,clothing ,,12,3004.21,3.6
+Customer 32,Mumbai ,female,Home,2025-05-05,13,23009.39,3.5
+Customer 33,Hyderabad,F,Electronics,2025-06-29,12,19857.07,3.8
+Customer 34,Delhi, male,Electronics,2025-05-11,5,1064.05,2.1
+Customer 35,Mumbai ,Male,electronics,2025-06-18,13,16458.5,3.2
+Customer 36,Pune,female,electronics,2025-05-14,1,19395.54,3.8
+Customer 37,Bengaluru,female,clothing ,2025-01-25,2,9673.67,3.8
+Customer 38,Delhi,female,Clothing,2025-05-21,8,2188.58,4.4
+Customer 39,Pune,F,Home,2025-04-27,13,2394.37,4.0
+Customer 40,Delhi, male,Home,2025-05-16,14,,5.0
+Customer 41,Hyderabad,F,clothing ,2025-05-29,13,21090.77,2.9
+Customer 42,Pune,Female,Beauty,2025-01-25,3,22811.81,3.1
+Customer 43,Bengaluru,Female,Clothing,2025-03-20,10,3508.86,3.2
+Customer 44,Mumbai , male,clothing ,2025-03-09,3,6279.7,3.4
+Customer 45, pune,F,Clothing,2025-06-22,8,4555.25,4.5
+Customer 46,Delhi,Male,Clothing,2025-01-12,8,5064.86,2.7
+Customer 47,Mumbai,female,Clothing,2025-02-01,2,21018.52,4.3
+Customer 48,Bengaluru,female,clothing ,2025-05-08,8,8637.59,3.2
+Customer 49,Pune, male,Home,2025-04-06,11,8130.38,3.8
+Customer 50, pune,Female,Home,2025-04-02,13,6071.19,3.9
+Customer 51,Bengaluru,Female,Clothing,2025-05-21,13,15393.41,3.1
+Customer 52,Pune,female,Beauty,2025-01-31,1,9792.99,3.5
+Customer 53,Chennai, male,Electronics,2025-03-19,6,18734.12,3.2
+Customer 54,Chennai,F,clothing ,2025-01-20,8,5536.71,2.2
+Customer 55,Bengaluru,Female,Electronics,2025-05-26,3,19800.85,3.3
+Customer 56,Chennai,F,Beauty,,8,15291.18,2.3
+Customer 57,Pune,Female,clothing ,2025-05-14,12,3299.55,3.2
+Customer 58,Pune,Female,Clothing,2025-06-09,1,,3.8
+Customer 59,Bengaluru,M,Home,2025-04-03,11,21656.19,3.7
+Customer 60, pune,,Electronics,2025-02-12,11,23112.53,
+Customer 61,Mumbai ,Male,electronics,2025-05-10,9,11909.65,2.3
+Customer 62,Delhi, male,electronics,2025-03-01,13,12280.51,4.0
+Customer 63, pune, male,Beauty,2025-05-31,11,23002.14,2.9
+Customer 64,Hyderabad,F,Clothing,2025-01-31,13,14883.17,3.2
+Customer 65,Pune,Female,Electronics,2025-01-05,9,1304.74,4.6
+Customer 66,Hyderabad,Male,Clothing,2025-06-11,5,22862.36,2.0
+Customer 67, pune,F,Electronics,2025-01-10,10,6581.55,3.8
+Customer 68,Delhi,M,Beauty,2025-03-30,4,14651.98,3.8
+Customer 69,Delhi,F,Beauty,2025-05-10,11,4555.08,3.2
+Customer 70,Mumbai,F,electronics,2025-05-06,6,1330.04,2.7
+Customer 71,Delhi,Female,Clothing,2025-01-11,12,8131.09,2.7
+Customer 72,Mumbai ,M,clothing ,2025-06-27,7,19622.14,4.7
+Customer 73,Delhi,F,electronics,2025-06-08,5,7300.89,3.3
+Customer 74, pune,Male,Clothing,2025-02-25,11,5892.38,3.0
+Customer 75,Mumbai,Male,electronics,2025-03-24,13,5710.68,3.3
+Customer 76, pune, male,clothing ,2025-05-17,10,13121.76,4.0
+Customer 77, pune,M,Home,2025-04-09,9,24400.76,2.4
+Customer 78,Delhi,M,Home,2025-05-29,3,11745.23,3.3
+Customer 79,Mumbai, male,Home,2025-03-14,7,14153.98,3.8
+Customer 80, pune,F,Home,2025-06-05,10,21585.48,4.8
+Customer 81,Delhi,M,Electronics,2025-04-25,10,13609.21,2.8
+Customer 82,Delhi,Male,Home,2025-01-07,11,5019.34,3.1
+Customer 83,Mumbai,Male,clothing ,2025-03-21,5,7840.1,3.1
+Customer 84,Hyderabad,Female,Beauty,2025-05-24,14,8093.45,3.8
+Customer 85,Mumbai ,M,Beauty,2025-04-07,7,10234.29,3.1
+Customer 86,Delhi,F,Electronics,2025-01-04,2,10956.33,3.6
+Customer 87,Mumbai , male,Home,2025-01-04,4,20094.66,4.3
+Customer 88,Delhi, male,Home,2025-04-13,2,9059.98,4.1
+Customer 89, pune,F,Home,2025-02-09,14,11971.68,3.3
+Customer 90,Pune,female,electronics,2025-01-17,13,15811.91,4.6
+Customer 91,Mumbai,Female,Clothing,2025-04-11,13,9754.29,3.7
+Customer 92,Mumbai , male,electronics,2025-04-13,12,20995.84,3.6
+Customer 93,,M,Clothing,2025-05-04,7,14892.61,2.1
+Customer 94,,Female,Home,2025-02-21,2,,5.0
+Customer 95,,M,Home,2025-02-21,13,17994.45,2.4
+Customer 96,Delhi,,electronics,2025-06-13,14,13427.37,2.7
+Customer 97, pune,Female,electronics,2025-05-04,11,13594.17,2.2
+Customer 98,Chennai, male,Clothing,2025-06-15,1,12286.65,3.9
+Customer 99,Delhi,Female,Beauty,2025-06-27,9,12676.79,2.7
+Customer 100,Mumbai,Female,Clothing,2025-03-04,1,19251.23,2.5
+Customer 101,Delhi,Female,electronics,2025-04-26,8,3023.05,2.3
+Customer 102,Hyderabad,female,clothing ,2025-03-03,2,8691.89,2.3
+Customer 103,Delhi,Female,electronics,2025-01-07,12,2349.83,3.8
+Customer 104,Mumbai,M,clothing ,2025-06-04,8,18954.53,4.1
+Customer 105,Hyderabad,Male,Electronics,2025-04-02,13,7171.4,3.2
+Customer 106,Mumbai ,F,electronics,2025-01-14,3,22487.05,3.4
+Customer 107,Mumbai ,Female,Electronics,2025-03-27,6,13401.17,4.1
+Customer 108,Delhi, male,Beauty,2025-05-13,3,20118.37,2.1
+Customer 109,Delhi,Female,Clothing,2025-05-10,14,24483.82,3.0
+Customer 110,Mumbai , male,clothing ,2025-03-03,7,21074.83,
+Customer 111,Mumbai,M,Clothing,2025-05-29,10,21741.35,3.7
+Customer 112,Bengaluru, male,Electronics,2025-03-20,9,10495.62,2.8
+Customer 113,Bengaluru,F,clothing ,2025-05-29,2,14017.2,3.6
+Customer 114,,Male,Clothing,2025-05-18,12,6720.27,3.0
+Customer 115,Mumbai , male,electronics,2025-02-27,12,5304.77,3.6
+Customer 116,Mumbai , male,Home,2025-04-30,14,12884.94,2.4
+Customer 117,Bengaluru,Male,Electronics,2025-06-16,5,15078.7,2.4
+Customer 118,Mumbai ,F,Clothing,2025-05-13,13,8812.15,2.4
+Customer 119,Delhi,Female,Electronics,2025-03-06,6,14451.37,4.8
+Customer 120,Chennai, male,Electronics,2025-01-13,4,22242.78,
+Customer 121,Pune,Male,clothing ,2025-03-23,4,14139.68,2.5
+Customer 122,Delhi,M,clothing ,2025-06-22,4,18159.92,2.6
+Customer 123,Hyderabad,Male,Home,2025-06-09,2,20230.22,4.2
+Customer 124,Chennai,M,electronics,2025-06-13,4,24723.86,2.5
+Customer 125,Bengaluru,F,Electronics,2025-05-19,11,15278.34,2.7
+Customer 126,Mumbai ,Female,Clothing,2025-05-29,1,20267.83,4.9
+Customer 127,Delhi,Male,Beauty,2025-02-21,12,24084.91,
+Customer 128,Mumbai ,female,Electronics,2025-04-27,6,23638.04,4.0
+Customer 129,Mumbai, male,Electronics,2025-01-26,1,3956.51,4.9
+Customer 130,Mumbai,F,Home,2025-02-03,10,10456.61,3.1
+Customer 131,Delhi,,electronics,2025-02-21,6,8437.76,2.1
+Customer 132,Delhi, male,Beauty,2025-04-22,1,2629.66,2.7
+Customer 133,Bengaluru,Male,clothing ,2025-03-23,6,16014.4,4.5
+Customer 134,Delhi,M,clothing ,2025-06-29,10,18529.66,4.6
+Customer 135,Delhi,Male,Clothing,2025-06-06,8,21279.14,4.3
+Customer 136,Mumbai ,female,Beauty,2025-06-15,11,3508.03,2.3
+Customer 137,Chennai,Male,clothing ,2025-02-11,2,21972.88,4.4
+Customer 138, pune,Male,Clothing,2025-01-21,2,16251.68,4.8
+Customer 139,Delhi,female,electronics,2025-02-11,14,17746.68,3.8
+Customer 140,Hyderabad,F,Clothing,2025-05-21,13,22810.29,4.8
+Customer 141,Mumbai,Male,clothing ,2025-04-23,12,15806.65,4.5
+Customer 142,Delhi,female,Home,2025-04-15,4,8728.71,4.0
+Customer 143, pune, male,Home,2025-01-17,11,20715.13,3.7
+Customer 144,Chennai,M,Home,,3,9394.95,3.0
+Customer 145, pune,M,clothing ,2025-05-17,4,1338.59,2.5
+Customer 146,Delhi,Male,Home,2025-06-18,13,20851.04,
+Customer 147,Bengaluru,F,Beauty,2025-05-09,12,8957.21,3.0
+Customer 148,Mumbai,F,electronics,2025-05-10,7,19458.95,4.6
+Customer 149,Mumbai, male,Clothing,2025-03-01,13,9387.57,5.0
+Customer 150,Bengaluru,Male,Clothing,2025-02-17,11,21596.17,4.3
+Customer 151,Mumbai ,M,clothing ,2025-01-29,1,5878.01,2.3
+Customer 152,Pune,,Home,2025-04-07,6,24376.41,2.9
+Customer 153,Delhi,Male,Home,2025-01-10,3,19604.09,2.3
+Customer 154,Mumbai,F,Electronics,2025-02-27,11,3298.83,4.0
+Customer 155,Hyderabad,female,electronics,2025-01-21,10,14361.53,4.3
+Customer 156,Mumbai,F,Beauty,2025-01-28,7,24641.5,4.8
+Customer 157, pune,M,Clothing,2025-02-03,10,12041.1,3.3
+Customer 158,Mumbai,Female,Electronics,2025-01-08,2,4961.62,4.7
+Customer 159,Mumbai, male,Electronics,2025-06-26,14,12377.07,4.6
+Customer 160,Pune, male,clothing ,2025-03-20,2,13055.21,3.0
+Customer 161,Pune,M,Clothing,2025-05-25,13,18671.33,4.6
+Customer 162,Chennai,F,clothing ,2025-03-28,4,17621.72,3.1
+Customer 163,Mumbai ,Male,Beauty,2025-03-29,1,10362.48,2.9
+Customer 164,Hyderabad,F,Electronics,2025-06-22,3,5841.57,3.9
+Customer 165,Mumbai,M,Electronics,,13,16303.83,3.0
+Customer 166,Mumbai, male,electronics,2025-06-09,9,10831.75,3.9
+Customer 167,Delhi,F,Beauty,2025-06-21,7,3740.77,3.8
+Customer 168,Pune, male,Electronics,2025-03-28,7,22564.02,3.7
+Customer 169,Hyderabad,Male,Beauty,2025-04-11,13,17434.94,3.1
+Customer 170,Chennai, male,Clothing,2025-01-08,13,17238.0,3.6
+Customer 171,Mumbai , male,Home,2025-03-18,11,20653.3,3.8
+Customer 172,Bengaluru,Female,Electronics,2025-03-28,4,13476.71,3.6
+Customer 173,Mumbai ,Female,electronics,2025-02-12,2,20468.83,3.3
+Customer 174, pune,female,Clothing,2025-05-09,14,,2.0
+Customer 175,Mumbai,Female,Beauty,2025-04-19,4,2145.8,3.8
+Customer 176,Chennai, male,clothing ,2025-06-28,6,10428.58,2.5
+Customer 177, pune,M,Clothing,2025-06-01,11,12687.89,
+Customer 178,Hyderabad, male,Electronics,2025-06-01,11,18144.96,4.3
+Customer 179,Bengaluru,M,Beauty,2025-01-17,3,3111.18,3.5
+Customer 180,Pune,M,Home,2025-05-13,1,3930.45,3.6
+Customer 181,Chennai,Female,Clothing,2025-05-28,14,6960.25,4.9
+Customer 182,Chennai,F,Electronics,2025-01-21,12,7029.21,4.5
+Customer 183,Mumbai,Male,electronics,2025-02-27,8,18438.52,4.7
+Customer 184,Delhi,Female,clothing ,2025-06-08,12,6642.9,4.4
+Customer 185,Chennai,Female,Beauty,2025-04-20,13,16010.9,2.3
+Customer 186,Delhi,F,Clothing,2025-05-19,5,12609.71,2.4
+Customer 187,Bengaluru,Male,Clothing,2025-06-29,5,14545.71,3.6
+Customer 188,Bengaluru, male,Home,2025-05-23,11,21033.62,2.7
+Customer 189,Delhi,female,Home,2025-05-15,4,10407.35,3.4
+Customer 190,Delhi,female,electronics,2025-01-28,6,19387.33,
+Customer 191,Delhi, male,clothing ,2025-02-20,3,10839.88,3.6
+Customer 192,Bengaluru,Female,electronics,2025-01-05,9,9169.85,4.2
+Customer 193,Mumbai ,,Electronics,2025-01-05,5,23986.37,4.1
+Customer 194,Bengaluru,Female,Electronics,2025-04-04,3,5017.09,3.6
+Customer 195,Delhi,M,electronics,2025-04-06,11,2713.26,4.5
+Customer 196,Mumbai,Female,clothing ,2025-01-08,1,19389.16,3.3
+Customer 197, pune,Female,electronics,2025-03-05,10,2172.12,4.7
+Customer 198,Mumbai , male,clothing ,2025-05-18,12,21008.44,2.2
+Customer 199,Pune, male,clothing ,2025-02-07,6,11211.24,4.9
+Customer 200, pune, male,Beauty,2025-04-21,2,22930.09,4.0
+Customer 201,Mumbai,female,clothing ,2025-04-22,13,18177.56,3.1
+Customer 202,Delhi,M,Home,2025-03-22,3,15454.91,2.6
+Customer 203,Delhi, male,clothing ,2025-05-16,1,23758.02,3.4
+Customer 204,Pune,Male,clothing ,2025-04-14,9,10217.91,2.6
+Customer 205,Mumbai ,female,clothing ,2025-06-02,8,23875.13,2.5
+Customer 206,,F,Electronics,2025-03-14,12,3807.53,3.9
+Customer 207,Mumbai ,Male,Home,2025-06-27,2,12352.0,3.6
+Customer 208,Delhi,Male,Home,2025-02-18,12,7112.82,4.0
+Customer 209,Bengaluru, male,electronics,2025-02-05,11,13726.15,4.8
+Customer 210,Mumbai,F,Beauty,2025-05-06,8,4469.34,3.6
+Customer 211,Pune,F,clothing ,2025-03-09,12,,3.7
+Customer 212,Mumbai,female,Clothing,2025-03-19,14,21236.99,2.3
+Customer 213,Hyderabad,F,Beauty,2025-04-15,9,23903.29,4.2
+Customer 214,Hyderabad,M,Beauty,2025-06-18,1,4289.47,3.2
+Customer 215,Mumbai , male,Home,2025-05-02,13,15771.65,4.9
+Customer 216,Delhi,F,Beauty,2025-04-29,5,12118.81,4.5
+Customer 217,Delhi,female,clothing ,2025-04-24,8,8937.4,3.6
+Customer 218,Delhi,M,clothing ,2025-01-10,11,9112.73,2.4
+Customer 219,Delhi,Female,Electronics,2025-05-29,14,10613.44,4.6
+Customer 220,Delhi,Female,clothing ,2025-06-13,2,17770.68,4.4
+Customer 221,Bengaluru,M,clothing ,2025-05-20,4,,2.6
+Customer 222, pune,female,Home,2025-04-01,7,11762.2,2.9
+Customer 223,Chennai,M,clothing ,2025-01-02,3,2360.37,4.4
+Customer 224, pune, male,Electronics,2025-04-28,13,2405.25,2.6
+Customer 225,Mumbai, male,Clothing,2025-01-13,12,557.32,4.8
+Customer 226, pune,Female,Home,2025-06-09,5,24208.64,3.3
+Customer 227,,F,Clothing,2025-04-05,8,628.72,2.3
+Customer 228,Mumbai,female,Home,2025-05-24,12,3025.8,4.4
+Customer 229, pune,Female,electronics,2025-02-01,10,8207.62,3.1
+Customer 230,Bengaluru,F,Beauty,2025-02-01,3,,3.6
+Customer 231,Chennai,F,electronics,2025-05-04,4,24071.42,2.3
+Customer 232,, male,clothing ,2025-01-11,14,19855.33,2.0
+Customer 233,Bengaluru,Male,Clothing,2025-01-10,9,17418.73,3.9
+Customer 234,Delhi,Male,clothing ,2025-01-15,14,13271.87,3.5
+Customer 235,Delhi,M,Beauty,2025-01-17,14,2624.28,3.8
+Customer 236,Delhi, male,Home,2025-06-17,7,23975.18,4.4
+Customer 237,Delhi,F,Beauty,2025-05-26,1,19080.61,3.9
+Customer 238,Pune,female,Electronics,2025-06-02,14,16154.26,2.5
+Customer 239,Pune,Male,Beauty,2025-02-28,12,19096.38,3.1
+Customer 240,Pune,F,Electronics,2025-03-19,4,18240.53,4.7
+Customer 241,,Male,Beauty,2025-05-04,4,16112.17,4.3
+Customer 242,Delhi,Male,Electronics,2025-04-24,9,24524.13,3.7
+Customer 243,Delhi,Male,Clothing,2025-01-22,6,22632.41,2.8
+Customer 244,Bengaluru,female,clothing ,,9,16343.29,2.9
+Customer 245,Mumbai, male,clothing ,2025-06-21,12,17482.79,4.2
+Customer 246,Bengaluru,female,electronics,2025-02-01,6,1764.1,4.6
+Customer 247,Mumbai,Female,clothing ,2025-06-28,6,16912.98,4.0
+Customer 248,Hyderabad,F,Home,2025-06-23,5,1582.05,4.4
+Customer 249,Bengaluru, male,Beauty,2025-04-23,5,14912.46,4.3
+Customer 250, pune, male,electronics,2025-04-30,2,24984.16,2.4
+Customer 251, pune, male,Home,2025-05-29,8,14117.26,3.3
+Customer 252,Mumbai , male,Home,2025-05-02,8,12093.65,2.5
+Customer 253,Delhi,female,Electronics,2025-02-01,11,8164.94,2.7
+Customer 254,Mumbai, male,clothing ,2025-04-29,13,3452.8,4.6
+Customer 255,Mumbai,M,Clothing,2025-02-08,1,18410.08,3.4
+Customer 256,Delhi,F,Clothing,2025-01-12,8,5218.68,3.6
+Customer 257,Chennai, male,electronics,2025-06-24,5,3324.41,2.5
+Customer 258,Mumbai ,F,Clothing,2025-01-18,2,10833.19,2.9
+Customer 259,Chennai,M,Beauty,2025-05-29,14,19985.88,2.7
+Customer 260,Chennai,M,Clothing,2025-05-21,2,18754.08,2.6
+Customer 261,Chennai,F,electronics,2025-05-29,14,1844.62,3.9
+Customer 262,Delhi,Male,Clothing,2025-05-06,6,11651.02,2.8
+Customer 263,Chennai,Female,Beauty,,11,13299.65,3.9
+Customer 264, pune,Male,Electronics,2025-02-15,13,16291.39,2.2
+Customer 265,Pune,Male,electronics,2025-04-14,9,16429.1,
+Customer 266,,female,Electronics,2025-05-15,1,9435.08,2.8
+Customer 267,Mumbai,Male,Electronics,2025-05-31,12,14236.59,3.8
+Customer 268,Mumbai, male,Electronics,2025-03-27,6,12286.02,4.0
+Customer 269,Hyderabad,female,Home,2025-05-30,9,22182.46,3.3
+Customer 270,Delhi,female,clothing ,2025-03-30,8,13491.5,3.3
+Customer 271,Bengaluru,M,Home,2025-01-22,11,11305.29,4.2
+Customer 272,Delhi,Male,clothing ,2025-04-02,6,10409.89,2.0
+Customer 273,Mumbai,M,Electronics,2025-01-29,3,14524.48,3.0
+Customer 274,Mumbai,F,electronics,2025-01-13,8,20197.44,4.5
+Customer 275,Hyderabad,Female,clothing ,2025-01-02,9,13690.84,3.8
+Customer 276,Chennai,female,Beauty,2025-01-29,1,16710.55,3.0
+Customer 277,Delhi,F,Beauty,2025-06-29,12,18577.47,4.7
+Customer 278,Delhi,F,Clothing,2025-01-27,9,13244.12,4.3
+Customer 279,Hyderabad, male,clothing ,2025-02-19,14,10957.02,2.8
+Customer 280, pune,Female,electronics,2025-04-05,6,21978.3,3.9
+Customer 281,Mumbai,F,Home,2025-05-31,6,10728.9,3.8
+Customer 282,Hyderabad,F,Electronics,2025-03-29,12,11817.6,3.2
+Customer 283,Delhi,Female,Clothing,2025-02-13,4,24763.36,3.1
+Customer 284,Mumbai,Female,Beauty,,1,505.82,3.0
+Customer 285,Bengaluru,F,Home,2025-06-20,10,5044.09,3.9
+Customer 286,Hyderabad,Female,Home,2025-06-14,8,9907.12,
+Customer 287,Mumbai ,F,Electronics,2025-04-07,2,,4.5
+Customer 288,Mumbai,F,clothing ,2025-01-03,12,2215.73,4.0
+Customer 289,Delhi, male,Beauty,2025-04-28,1,732.39,2.2
+Customer 290,Pune,Male,electronics,2025-01-19,2,1790.75,3.9
+Customer 291,Delhi,F,Home,2025-01-23,1,2669.31,2.8
+Customer 292,Chennai,M,Electronics,2025-06-06,1,1421.12,3.8
+Customer 293,Delhi,female,electronics,2025-01-30,9,12254.64,4.0
+Customer 294, pune,Male,clothing ,2025-02-08,13,14728.55,2.7
+Customer 295, pune,Male,Beauty,2025-04-18,14,7156.33,3.4
+Customer 296,Pune,Male,clothing ,2025-04-21,1,10258.04,
+Customer 297,Chennai, male,Home,2025-01-25,13,2746.63,2.2
+Customer 298,Mumbai ,F,electronics,2025-05-08,4,8741.08,
+Customer 299,Pune, male,electronics,2025-04-21,10,13301.72,3.1
+Customer 300,Pune,F,electronics,2025-05-16,6,18440.66,5.0
+Customer 301,Mumbai, male,Home,2025-04-16,7,581.99,3.3
+Customer 302, pune, male,Home,2025-05-24,2,11949.11,3.0
+Customer 303,Mumbai,female,clothing ,2025-03-13,6,7776.57,3.7
+Customer 304,Delhi,M,Clothing,2025-05-09,7,21394.13,2.3
+Customer 305,Chennai, male,clothing ,2025-04-18,10,18031.06,4.9
+Customer 306,Mumbai ,female,Beauty,2025-01-05,14,14933.16,
+Customer 307,Mumbai ,Female,Electronics,2025-01-03,10,7293.01,4.3
+Customer 308,Delhi,M,electronics,2025-05-12,2,22803.31,2.5
+Customer 309,, male,Clothing,2025-04-14,2,1604.97,3.2
+Customer 310,Delhi,Male,Electronics,2025-03-05,10,3181.96,3.3
+Customer 311, pune,Female,Clothing,2025-04-16,7,10094.94,4.5
+Customer 312,Mumbai ,Female,clothing ,2025-04-08,12,3548.72,2.0
+Customer 313,Delhi,female,Home,2025-01-10,1,23932.18,2.9
+Customer 314,Bengaluru,Female,electronics,2025-05-29,8,20050.74,4.9
+Customer 315,Bengaluru,M,clothing ,2025-05-08,11,6845.07,3.4
+Customer 316,Mumbai, male,Electronics,2025-02-15,13,14919.58,3.1
+Customer 317, pune, male,Electronics,2025-06-04,3,24567.1,2.4
+Customer 318,Delhi,Male,Electronics,2025-03-07,11,22162.87,4.9
+Customer 319,Mumbai ,female,Electronics,2025-06-18,6,15219.56,2.1
+Customer 320,Pune,Male,Electronics,2025-04-22,9,22641.24,4.2
+Customer 321,Pune,Female,Clothing,2025-01-13,6,24735.03,4.3
+Customer 322,Mumbai ,Male,clothing ,2025-05-17,9,18712.14,2.7
+Customer 323,Chennai,M,electronics,2025-06-13,7,2092.17,4.0
+Customer 324,Delhi, male,Home,2025-03-27,9,10338.72,2.3
+Customer 325,Delhi,Female,Home,2025-03-31,2,21026.73,2.8
+Customer 326,Chennai,Male,clothing ,2025-02-27,12,6148.95,4.4
+Customer 327,Chennai,female,clothing ,2025-02-23,8,,4.6
+Customer 328,Mumbai,M,Home,2025-01-12,8,3448.3,3.8
+Customer 329,Bengaluru,,Home,2025-01-14,2,1650.16,3.5
+Customer 330,Chennai,Male,Clothing,2025-05-01,12,9910.22,2.5
+Customer 331,Chennai, male,Beauty,2025-06-11,14,1399.93,2.2
+Customer 332,Hyderabad,Male,electronics,2025-05-01,4,23953.12,2.4
+Customer 333,Mumbai,Female,Electronics,2025-01-20,14,20742.04,2.7
+Customer 334, pune,Male,Beauty,2025-03-16,11,20118.86,3.0
+Customer 335,,M,clothing ,2025-05-24,7,15929.56,3.1
+Customer 336,Hyderabad,Male,Home,2025-03-11,11,5799.94,3.0
+Customer 337,Mumbai , male,Beauty,2025-02-25,4,13197.38,2.7
+Customer 338,Bengaluru,female,electronics,2025-04-11,4,15133.21,3.5
+Customer 339,Chennai,F,clothing ,2025-05-12,6,13363.27,4.5
+Customer 340,Bengaluru,Male,Electronics,2025-04-21,10,6875.72,2.8
+Customer 341,Delhi, male,Electronics,2025-05-05,6,13123.57,4.8
+Customer 342,Mumbai , male,electronics,2025-05-12,10,12534.07,4.6
+Customer 343, pune,,electronics,2025-01-20,3,24910.23,2.5
+Customer 344,Bengaluru,M,Home,2025-05-18,9,22487.19,4.4
+Customer 345,Pune, male,Electronics,2025-01-24,12,11852.83,3.7
+Customer 346,Delhi, male,clothing ,2025-06-03,10,15761.97,3.7
+Customer 347,Mumbai, male,Beauty,2025-02-06,14,18822.85,3.2
+Customer 348, pune, male,clothing ,2025-02-23,11,1354.2,3.5
+Customer 349,Delhi,Female,Clothing,2025-04-13,2,22425.58,3.2
+Customer 350,,Female,Clothing,2025-05-29,6,21573.11,3.6
+Customer 174, pune,female,Clothing,2025-05-09,14,,2.0
+Customer 302, pune, male,Home,2025-05-24,2,11949.11,3.0
+Customer 260,Chennai,M,Clothing,2025-05-21,2,18754.08,2.6
+Customer 348, pune, male,clothing ,2025-02-23,11,1354.2,3.5
+Customer 75,Mumbai,Male,electronics,2025-03-24,13,5710.68,3.3
+Customer 81,Delhi,M,Electronics,2025-04-25,10,13609.21,2.8
+Customer 343, pune,,electronics,2025-01-20,3,24910.23,2.5
+Customer 324,Delhi, male,Home,2025-03-27,9,10338.72,2.3
+Customer 319,Mumbai ,female,Electronics,2025-06-18,6,15219.56,2.1
+Customer 31,Delhi,,clothing ,,12,3004.21,3.6
+Customer 206,,F,Electronics,2025-03-14,12,3807.53,3.9
+Customer 116,Mumbai , male,Home,2025-04-30,14,12884.94,2.4

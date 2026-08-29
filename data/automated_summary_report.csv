@@ -1,0 +1,11 @@
+Metric,Value
+Original Rows,362.0
+Cleaned Rows,350.0
+Duplicates Removed,12.0
+Missing Values Before Cleaning,60.0
+Missing Values After Cleaning,0.0
+Total Sales,4569632.210000001
+Total Orders,2744.0
+Average Sales,13056.092028571431
+Average Rating,3.469714285714286
+Average Sales Per Order,2918.025230025847
